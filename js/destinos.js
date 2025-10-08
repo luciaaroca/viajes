@@ -5,7 +5,7 @@ const destinos = [
 "Málaga",
 "Bilbao",
 "Granada",
-"Malaga",
+"Cantabria",
 "Palma de Mallorca",
 "Alicante",
 "Menorca"

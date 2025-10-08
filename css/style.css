@@ -2,7 +2,7 @@
 :root{
     --font-normal:400;
     --font-bold:700;
-    --color-header:#168e78;
+    --color-header:#282834;
     --color-whitetext:#f6f3e8;
 
 }
@@ -54,68 +54,122 @@ table {
 
 /*MI CSS*/
 body {
- 
+  display: flex;/*PONE LAS COSAS AL LADO DE OTRAS*/
+  flex-direction: column; /*lo alinea en columnasS*/
   font-family: "Unna", serif;
   font-weight: 400;
   font-style: normal;
-  background-color: darkgray;
+ 
+  min-height: 100dvh;
 }
 
 header{
- /*    position:fixed;
+    position:fixed;
     top:0;
-    left:0; */
+    left:0; 
     text-align: center;
     background-color: var(--color-header);
     color:var(--color-whitetext) ;
     font-weight: var(--font-bold);
-    font-size: 20px;
+    font-size: 40px;
     padding: 20px;
     box-sizing: border-box;
     width: 100%;
     z-index: 999;
 }
-main{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    width: 100%;
-    flex-grow:1;
-    background-color: brown;
-    
+
+#principal {
+    background-color: white; 
+    box-sizing: border-box;
 }
+
 h2{
     margin-bottom: 10px;
+    font-size: 24px;
+    font-weight: 700;
+    
 }
-.section{
+.section1{
+   margin: 0 auto;
    padding: 20px;
-   width: 950px; /*no se me reduce hasta entrar*/
-   background-color: pink;
+   width: 80%;
+   margin-top: 80px;
+   background-color:white;
    border-bottom: 3px solid white;
 }
 .fotoBienvenida{
-    width: 950px;
+    width: 100%;
     height: 300px;
     border: 5px solid white;
     object-fit: contain;
+
 }
 .foto1{
   object-fit: fill; /*rellenamos por defecto todo el espacio que ocupa*/
 } 
-.recomendados{
-    display:flex;
-    justify-content: space-between;
-  
+
+
+.section2{
+   margin: 0 auto;
+   padding: 20px;
+   background-color: white;
+   width:80%;
 }
-.viajes {
+div {
+    display: flex;         /* activa Flexbox */
+    flex-wrap: wrap;       /* permite que los hijos pasen a la siguiente línea */
+    gap: 30px;             /* espacio entre las “cajitas” */
+    justify-content: space-between; /* opcional: centra las cajas horizontalmente */
+    width: 100%;
     background-color: white;
-    border: 3px solid black;
+    
+}
+.viajes{
+    border: 3px solid var(--color-marron);
     width: 300px;
-    height: 300px;
+    height: auto;
+    box-sizing: border-box;
+    background-color: white;
+    border: 2px solid  darkgray;
+
 }
 
- @media (max-width: 800px){
-   .recomendados{
-    flex-direction: column; /*hemos cambiado tdo a columna por lo que justify y align se cambian los ejes*/
-    align-items: center;
-   }}
+.fotoviaje{
+    width: 100%;
+}
+.tituloviaje{
+    margin: 20px 10px 20px 10px;
+    font-size: 24px;
+    font-weight: 500;
+}
+.parrafoviaje{
+    margin: 20px 10px 20px 10px;
+}
+
+
+.section3{
+   margin: 0 auto;
+   padding: 20px;
+   background-color: white;
+   width:80%;
+}
+
+.selectDestinos{
+    background-color: white;
+    border: 1px solid darkgrey;
+    border-radius: 5px;
+    width: 100%;
+    height: 40px;
+
+}
+@media (max-width:790px){
+
+    div{
+        justify-content: center;}
+    .section2{
+   
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+}
+}
